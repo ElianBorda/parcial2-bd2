@@ -1,0 +1,602 @@
+[
+  {
+    "materias_aprobadas": 14,
+    "promedio_academico": 1.49,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 5,
+    "promedio_academico": 1.58,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 32,
+    "promedio_academico": 2.59,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 15,
+    "promedio_academico": 3.03,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 13,
+    "promedio_academico": 8.04,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 12,
+    "promedio_academico": 1.73,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 20,
+    "promedio_academico": 9.32,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 55,
+    "promedio_academico": 7.32,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 35,
+    "promedio_academico": 5.44,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 13,
+    "promedio_academico": 6.45,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 59,
+    "promedio_academico": 7.03,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 56,
+    "promedio_academico": 7.03,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 11,
+    "promedio_academico": 3.11,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 5,
+    "promedio_academico": 7.44,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 12,
+    "promedio_academico": 9.31,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 20,
+    "promedio_academico": 3.26,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 34,
+    "promedio_academico": 5.97,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 10,
+    "promedio_academico": 5.92,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 22,
+    "promedio_academico": 9.08,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 35,
+    "promedio_academico": 9.7,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 51,
+    "promedio_academico": 7.34,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 46,
+    "promedio_academico": 1.5,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 41,
+    "promedio_academico": 4.57,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 10,
+    "promedio_academico": 7.98,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 43,
+    "promedio_academico": 6.52,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 1,
+    "promedio_academico": 7.41,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 23,
+    "promedio_academico": 9.49,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 37,
+    "promedio_academico": 8.71,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 29,
+    "promedio_academico": 3.2,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 12,
+    "promedio_academico": 8.95,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 59,
+    "promedio_academico": 7.03,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 30,
+    "promedio_academico": 4.6,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 15,
+    "promedio_academico": 3.57,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 49,
+    "promedio_academico": 8.39,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 46,
+    "promedio_academico": 2.71,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 56,
+    "promedio_academico": 6.85,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 29,
+    "promedio_academico": 5.29,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 21,
+    "promedio_academico": 1.59,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 6,
+    "promedio_academico": 3.75,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 27,
+    "promedio_academico": 9.35,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 30,
+    "promedio_academico": 7.02,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 58,
+    "promedio_academico": 9.31,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 34,
+    "promedio_academico": 5.26,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 47,
+    "promedio_academico": 7.1,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 8,
+    "promedio_academico": 8.56,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 0,
+    "promedio_academico": 7.8,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 18,
+    "promedio_academico": 9.06,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 32,
+    "promedio_academico": 7.52,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 18,
+    "promedio_academico": 4.9,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 57,
+    "promedio_academico": 7.35,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 4,
+    "promedio_academico": 5.08,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 38,
+    "promedio_academico": 9.3,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 57,
+    "promedio_academico": 2.26,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 12,
+    "promedio_academico": 7.9,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 36,
+    "promedio_academico": 9.27,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 53,
+    "promedio_academico": 7.49,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 41,
+    "promedio_academico": 3.13,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 41,
+    "promedio_academico": 7.28,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 10,
+    "promedio_academico": 5.46,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 35,
+    "promedio_academico": 4.07,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 31,
+    "promedio_academico": 5.37,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 41,
+    "promedio_academico": 1.51,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 33,
+    "promedio_academico": 1.06,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 50,
+    "promedio_academico": 9.87,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 19,
+    "promedio_academico": 5.74,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 3,
+    "promedio_academico": 9.22,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 16,
+    "promedio_academico": 4.9,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 28,
+    "promedio_academico": 5.35,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 30,
+    "promedio_academico": 3.01,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 57,
+    "promedio_academico": 1.41,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 27,
+    "promedio_academico": 5.61,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 54,
+    "promedio_academico": 5.79,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 52,
+    "promedio_academico": 9.5,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 29,
+    "promedio_academico": 5.85,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 53,
+    "promedio_academico": 7.02,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 31,
+    "promedio_academico": 8.1,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 37,
+    "promedio_academico": 5.59,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 12,
+    "promedio_academico": 3.17,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 27,
+    "promedio_academico": 7.65,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 23,
+    "promedio_academico": 3.44,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 7,
+    "promedio_academico": 1.13,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 51,
+    "promedio_academico": 9.05,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 28,
+    "promedio_academico": 6.14,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 1,
+    "promedio_academico": 1.92,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 21,
+    "promedio_academico": 6.3,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 17,
+    "promedio_academico": 7.98,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 44,
+    "promedio_academico": 3.57,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 11,
+    "promedio_academico": 1.32,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 25,
+    "promedio_academico": 5.65,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 6,
+    "promedio_academico": 2.64,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 3,
+    "promedio_academico": 7.55,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 53,
+    "promedio_academico": 4.51,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 32,
+    "promedio_academico": 7.8,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 35,
+    "promedio_academico": 9.98,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 32,
+    "promedio_academico": 7.95,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 32,
+    "promedio_academico": 4.54,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 24,
+    "promedio_academico": 2.76,
+    "carrera": "Licenciatura en Informatica",
+    "beca": true
+  },
+  {
+    "materias_aprobadas": 40,
+    "promedio_academico": 3.85,
+    "carrera": "Licenciatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 15,
+    "promedio_academico": 4.51,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  },
+  {
+    "materias_aprobadas": 26,
+    "promedio_academico": 2.34,
+    "carrera": "Tecnicatura en Informatica",
+    "beca": false
+  }
+]
