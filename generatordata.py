@@ -6,6 +6,11 @@ fake = Faker()
 
 def generate_data():
     return {
+        "nombre": fake.first_name(),
+        "apellido": fake.last_name(),
+        "direccion": fake.address(),
+        "telefono": fake.phone_number(),
+        "email": fake.email(),
         "edad": random.randint(17, 70),
         "genero": random.choice(["Masculino", "Femenino", "Otro"]),
         "nacionalidad": random.choice(["Local", "Extranjero"]),

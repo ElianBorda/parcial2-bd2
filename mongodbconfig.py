@@ -19,7 +19,6 @@ def get_all_documents(db_name, collection_name):
 
 def get_documents(db_name, collection_name, query):
     collection = get_collection(db_name, collection_name)
-    #return json.dumps(list(collection.aggregate(query)), indent=4, sort_keys=True, ensure_ascii=False)
     return list(collection.aggregate(query))
     
 def get_documents_no_serialized(db_name, collection_name, query):
@@ -46,3 +45,5 @@ def import_dataset(db_name, collection_name, dataset):
         collection.insert_many(data)
     
     
+def clean_print(data):
+    print(json.dumps(data, indent=4, sort_keys=True, ensure_ascii=False))

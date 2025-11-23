@@ -5,6 +5,20 @@ mejor_promedio = [
         }
     }, {
         '$limit': 1
+    }, 
+    {
+        '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
+        }
     }
 ]
 
@@ -19,6 +33,20 @@ mejor_promedio_informatica = [
         }
     }, {
         '$limit': 1
+    },
+    {
+        '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
+        }
     }
 ]
 
@@ -29,6 +57,20 @@ sin_becas = [
         '$match': {
             'beca': False
         }
+    },
+    {
+         '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
+        }
     }
 ]
 
@@ -38,6 +80,20 @@ estudiantes_con_beca_de_una_carrera = [
             'beca': True,
             'carrera': 'Tecnicatura en Informatica'
         }
+    },
+    {
+        '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
+        }
     }
 ]
 
@@ -45,6 +101,20 @@ estudiantes_de_una_carrera = [
     {
         '$match': {
             'carrera': 'Tecnicatura en Informatica'
+        }
+    },
+    {
+       '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
         }
     }
 ]
@@ -57,6 +127,20 @@ estudiantes_de_una_carrera_sin_beca_y_con_promedio_menor_a_5 = [
             'promedio_academico': {
                 '$lt': 5
             }
+        }
+    },
+    {
+        '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
         }
     }
 ]
@@ -71,6 +155,20 @@ estudiantes_con_beca_con_promedio_mayor_a_7_y_materias_menor_a_20 = [
             'materias_aprobadas': {
                 '$lt': 20
             }
+        }
+    },
+    {
+        '$project': {
+            '_id': {"$toString": '$_id'},
+            "edad": 1,
+            "genero": 1,
+            "nacionalidad": 1,
+            "inscripcion": 1,
+            "turno": 1,
+            "materias_aprobadas": 1,
+            "promedio_academico": 1,
+            "carrera": 1,
+            "beca": 1
         }
     }
 ]
