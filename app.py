@@ -22,7 +22,7 @@ def get_top_estudiantes():
 @app.route('/estudiantes/riesgo', methods=['GET'])
 def get_estudiantes_riesgo():
     estudiantes_riesgo = mdb.get_documents("unqestudiantes", "estudiantes", aggr.estudiantes_riesgo)
-    return jsonify(estudiantes_riesgo)
+    return jsonify(estudiantes_riesgo, "application/json; charset=utf-8")
 
 @app.route('/estudiantes/rangos', methods=['GET'])
 def get_rangos_promedio():

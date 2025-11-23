@@ -53,20 +53,21 @@ def deletes():
     print(mdb.delete_documents("unqestudiantes", "estudiantes", qud.eliminar_biotecnologia_sin_beca))
 
 def generate_and_import():
-    gd.generate_dataset(100)
+    gd.generate_dataset(500)
     mdb.import_dataset("unqestudiantes", "estudiantes", "estudiantesunq.json")
 
 if __name__ == "__main__":
     #print(mdb.delete_all_documents("unqestudiantes", "estudiantes"))
     
     # config()
-    # filters()
+    filters()
     # updates()
     # deletes()
     # generate_and_import()
     # querys()
+    # mdb.delete_all_documents("unqestudiantes", "estudiantes")
+    # dp.load_data(mdb.get_documents_no_serialized("unqestudiantes", "estudiantes", []))
     
-    #dp.load_data(mdb.get_documents_no_serialized("unqestudiantes", "estudiantes", []))
+    # print (dp.get_grouped_by_career(mdb.get_documents_no_serialized("unqestudiantes", "estudiantes", []), "promedio_academico")) 
     
-    print (dp.get_grouped_by_career(mdb.get_documents_no_serialized("unqestudiantes", "estudiantes", []), "promedio_academico")) 
-    
+    # gd.generate_dataset(100)

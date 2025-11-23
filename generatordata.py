@@ -6,6 +6,11 @@ fake = Faker()
 
 def generate_data():
     return {
+        "edad": random.randint(17, 70),
+        "genero": random.choice(["Masculino", "Femenino", "Otro"]),
+        "nacionalidad": random.choice(["Local", "Extranjero"]),
+        "inscripcion": random.randint(2010, 2025),
+        "turno": random.choice(["Mañana", "Tarde", "Noche"]),
         "materias_aprobadas": random.randint(0, 60),
         "promedio_academico": round(random.uniform(1.0, 10.0), 2),
         "carrera": random.choice(["Licenciatura en Informatica", "Tecnicatura en Informatica", "Licenciatura en Biotecnologia"]),

@@ -1,50 +1,57 @@
 [
   {
-    "materias_aprobadas": 28,
-    "promedio_academico": 8.45,
-    "carrera": "Licenciatura en Informatica",
-    "beca": true
-  },
-  {
-    "materias_aprobadas": 15,
-    "promedio_academico": 7.82,
+    "edad": 22,
+    "genero": "Otro",
+    "nacionalidad": "Extranjero",
+    "inscripcion": 2018,
+    "turno": "Noche",
+    "materias_aprobadas": 29,
+    "promedio_academico": 2.16,
     "carrera": "Tecnicatura en Informatica",
     "beca": false
   },
   {
-    "materias_aprobadas": 32,
-    "promedio_academico": 9.18,
-    "carrera": "Licenciatura en Biotecnologia",
-    "beca": true
-  },
-  {
+    "edad": 55,
+    "genero": "Femenino",
+    "nacionalidad": "Local",
+    "inscripcion": 2019,
+    "turno": "Noche",
     "materias_aprobadas": 22,
-    "promedio_academico": 8.91,
+    "promedio_academico": 5.23,
     "carrera": "Licenciatura en Informatica",
     "beca": false
   },
   {
-    "materias_aprobadas": 18,
-    "promedio_academico": 6.77,
+    "edad": 34,
+    "genero": "Otro",
+    "nacionalidad": "Local",
+    "inscripcion": 2014,
+    "turno": "Mañana",
+    "materias_aprobadas": 59,
+    "promedio_academico": 2.07,
     "carrera": "Tecnicatura en Informatica",
-    "beca": true
+    "beca": false
   },
   {
+    "edad": 17,
+    "genero": "Otro",
+    "nacionalidad": "Extranjero",
+    "inscripcion": 2025,
+    "turno": "Mañana",
     "materias_aprobadas": 35,
-    "promedio_academico": 9.55,
+    "promedio_academico": 6.16,
     "carrera": "Licenciatura en Biotecnologia",
-    "beca": false
-  },
-  {
-    "materias_aprobadas": 12,
-    "promedio_academico": 7.23,
-    "carrera": "Licenciatura en Informatica",
     "beca": true
   },
   {
-    "materias_aprobadas": 27,
-    "promedio_academico": 8.64,
-    "carrera": "Tecnicatura en Informatica",
-    "beca": false
+    "edad": 57,
+    "genero": "Masculino",
+    "nacionalidad": "Local",
+    "inscripcion": 2011,
+    "turno": "Mañana",
+    "materias_aprobadas": 42,
+    "promedio_academico": 3.95,
+    "carrera": "Licenciatura en Biotecnologia",
+    "beca": true
   }
 ]
